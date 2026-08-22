@@ -4,3 +4,8 @@ Branch B - Task B2
 Branch B - Task B3
 Branch B - Task B4
 Branch B - Task B5
+Branch A - Task A1
+Branch A - Task A2
+Branch A - Task A3
+Branch A - Task A4
+Branch A - Task A5
