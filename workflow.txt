@@ -1,2 +1,3 @@
 Initial line
 Branch B - Task 1
+Branch B - Task 2
