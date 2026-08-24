@@ -1,6 +1,14 @@
 Initial line
+
 Branch B - Task 1
 Branch B - Task 2
 Branch B - Task 3
 Branch B - Task 4
 Branch B - Task 5
+
+Task A1
+Task A2
+Task A3
+Task A4
+Task A5
+
