@@ -1,0 +1,5 @@
+My name is Anamika Chauhan.
+I am a B.Tech student in Information Technology.
+I am interested in programming, DSA, and Web Development.
+Currently, I am exploring Git, GitHub, and open-source development.
+I have also started doing cp.
