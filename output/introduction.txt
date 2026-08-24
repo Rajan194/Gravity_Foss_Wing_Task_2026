@@ -1,0 +1,3 @@
+This is the introduction file. 
+I am Amogh, IIT2025290. I am the General secretary of Sports Council of IIITA. I started using git and github in opencode where I found it interesting to do. I also started storing all of my code on Github.
+Added another line of text for Task-1's part-3.
