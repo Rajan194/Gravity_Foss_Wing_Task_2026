@@ -1,0 +1,3 @@
+This is an introduction file.
+I am Amogh, IIT2025290. I started git and github in opencode where I found it fun. So, I store my code on github itself.
+Added another line in introduction.txt
